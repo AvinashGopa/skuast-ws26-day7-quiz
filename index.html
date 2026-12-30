@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#0e1b24">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="format-detection" content="telephone=no">
-<title>Winter School 2026 · Day 7 Quiz</title>
-<meta name="description" content="SKUAST-Kashmir × Avyagraha Winter School 2026, Day 7 quiz: 30 questions, 20 minutes.">
+<title>Winter School 2026 · Days 7 and 8 Quiz</title>
+<meta name="description" content="SKUAST-Kashmir × Avyagraha Winter School 2026, Days 7 and 8 quiz: 30 questions, 20 minutes.">
 <link rel="icon" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,7 +88,7 @@ footer a{color:var(--teal)}
 </style>
 </head>
 <body>
-<header><div class="hwrap"><img class="sk" src="skuast_logo.jpg" alt="SKUAST-Kashmir logo"><div class="htxt"><div class="t">Winter School 2026 · SKUAST-Kashmir × Avyagraha</div><div class="s">Day 7 Quiz: Machine learning foundations and the data pipeline</div></div><img src="logo.png" alt="Avyagraha logo"></div></header>
+<header><div class="hwrap"><img class="sk" src="skuast_logo.jpg" alt="SKUAST-Kashmir logo"><div class="htxt"><div class="t">Winter School 2026 · SKUAST-Kashmir × Avyagraha</div><div class="s">Days 7 and 8 Quiz: Machine learning foundations and the data pipeline</div></div><img src="logo.png" alt="Avyagraha logo"></div></header>
 
 <div id="bar" class="hidden sticky"><div class="bar"><div class="bwrap"><div class="prog" id="who"></div><div class="prog"><span id="answered">0</span> / <span id="total">30</span> answered</div><div class="timer" id="timer">20:00</div></div></div><div class="pbar"><div id="pfill"></div></div></div>
 
@@ -96,7 +96,7 @@ footer a{color:var(--teal)}
   <!-- START -->
   <section id="start">
     <div class="card">
-      <h1>Day 7 Quiz</h1>
+      <h1>Days 7 and 8 Quiz</h1>
       <p class="muted">Topics: what ML is, the ML workflow and data splits, missing values, scaling and encoding, feature engineering, cross-validation and tuning, regression and classification models, and evaluation metrics (MAE, RMSE, R², precision, recall, specificity, ROC-AUC).</p>
       <ul class="rules">
         <li><b>30</b> multiple-choice questions, one correct answer each.</li>
@@ -245,7 +245,7 @@ function showResult(){
   $("rscore").textContent = `${correct} / ${total}`;
   $("rpct").textContent = pct + "%";
   $("rtime").textContent = fmt((S.end - S.start)/1000);
-  $("rmsg").textContent = pct>=90?"Excellent! 🌟":pct>=75?"Very good 👏":pct>=50?"Good, revise the wrong ones":"Keep practising: review the Day 7 notes and try again";
+  $("rmsg").textContent = pct>=90?"Excellent! 🌟":pct>=75?"Very good 👏":pct>=50?"Good, revise the wrong ones":"Keep practising: review the Days 7 and 8 notes and try again";
   $("autoNote").classList.toggle("hidden", !S.auto);
   window.scrollTo(0,0);
 }
